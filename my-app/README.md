@@ -1,16 +1,54 @@
-# React + Vite
+# Project: Nuclear-Brutalist Interface
+## Built with React + Vite.js
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Description
+This application is a digital manifestation of a post-nuclear future, blending the raw, structural honesty of Brutalism with the high-tech, neon-lit aesthetics of Cyberpunk. It is designed as a functional terminal surviving in a high-tech wasteland.
 
-Currently, two official plugins are available:
+### Atmosphere & Style
+* **Brutalism:** Unapologetic structural layouts, heavy borders, and monolithic typography.
+* **Cyberpunk:** High-contrast neon accents, digital glitch effects, and high-tech interface elements.
+* **Nuclear Future:** Industrial "hazard" color palettes, terminal-style data readouts, and a post-apocalyptic aesthetic.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+### Installation & Usage
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+To initialize the system locally, follow these protocols:
 
-## Expanding the ESLint configuration
+1.  **Clone the Repository:**
+    ```bash
+    git clone <your-repository-url>
+    cd <project-directory>
+    ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2.  **Install Dependencies:**
+    ```bash
+    npm install
+    ```
+
+3.  **Launch the System:**
+    ```bash
+    npm run dev
+    ```
+    *Open the local address provided in the terminal (usually `http://localhost:5173`) to view the interface.*
+
+---
+
+### Deployment & Uploading
+
+To prepare the project for public access or server deployment:
+
+1.  **Compile Production Build:**
+    ```bash
+    npm run build
+    ```
+    *This command generates a `dist/` folder containing the optimized, production-ready code.*
+
+2.  **Deployment:**
+    * **Static Hosting:** Upload the contents of the `dist/` folder to your server, Vercel, Netlify, or GitHub Pages.
+    * **Manual Upload:** Copy the files from the `dist/` directory directly to your web server's public root.
+
+### Technical Commands
+* `npm run dev`: Starts the development server.
+* `npm run build`: Builds the app for production.
+* `npm run preview`: Locally previews the production build.
